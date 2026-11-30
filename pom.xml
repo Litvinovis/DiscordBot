@@ -29,7 +29,7 @@
         <tinkoff.sdk.version>1.51</tinkoff.sdk.version>
         <protobuf.version>4.36.2</protobuf.version>
         <lombok.version>1.18.48</lombok.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
     </properties>
 
     <dependencyManagement>
