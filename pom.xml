@@ -27,7 +27,7 @@
         <postgresql.version>42.7.13</postgresql.version>
         <jda.version>6.7.0</jda.version>
         <tinkoff.sdk.version>1.55</tinkoff.sdk.version>
-        <protobuf.version>4.36.2</protobuf.version>
+        <protobuf.version>4.37.0</protobuf.version>
         <lombok.version>1.18.48</lombok.version>
         <mockito.version>5.25.0</mockito.version>
     </properties>
